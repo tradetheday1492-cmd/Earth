@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Earth Orgone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>New Earth Orgone</h1>
+  <p>Channeling Source Energy into Sacred Form.</p>
+  <a href="#join">Join the Energetic Movement</a>
+</header>
+
+<section id="about">
+  <h2>About the Creator</h2>
+  <p>Each Orgone generator is born from stillness. New Earth Orgone was founded through deep meditation and inner purification. Its creator channels Source energy into each creation, making every generator a vessel of frequency for the awakening Earth.</p>
+</section>
+
+<section id="shop">
+  <h2>Our Generators</h2>
+  <div class="product-grid">
+    <!-- Small Generator -->
+    <div class="product-card">
+      <img src="images/small.png" alt="Small Orgone Generator">
+      <div class="product-info">
+        <h3>Small Generator</h3>
+        <p>Size: 3"</p>
+        <p>Price: $50</p>
+        <p>Starter tool for uplifting energy in any space.</p>
+      </div>
+    </div>
+    <!-- Medium Generators -->
+    <div class="product-card">
+      <img src="images/stillness.png" alt="Stillness Generator">
+      <div class="product-info">
+        <h3>Stillness Generator</h3>
+        <p>Size: 5-6"</p>
+        <p>Price: $150</p>
+        <p>Promotes calmness, meditation, and focus.</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="images/joy.png" alt="Joy Generator">
+      <div class="product-info">
+        <h3>Joy Generator</h3>
+        <p>Size: 5-6"</p>
+        <p>Price: $150</p>
+        <p>Uplifts positive energy, creativity, and happiness.</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="images/divine.png" alt="Divine Connection Generator">
+      <div class="product-info">
+        <h3>Divine Connection Generator</h3>
+        <p>Size: 5-6"</p>
+        <p>Price: $150</p>
+        <p>Enhances intuition and spiritual connection.</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="images/purifier.png" alt="Purifier Generator">
+      <div class="product-info">
+        <h3>Purifier Generator</h3>
+        <p>Size: 5-6"</p>
+        <p>Price: $150</p>
+        <p>Clears negative energies in homes and workplaces.</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="images/galactic.png" alt="Galactic Consciousness Generator">
+      <div class="product-info">
+        <h3>Galactic Consciousness Generator</h3>
+        <p>Size: 5-6"</p>
+        <p>Price: $150</p>
+        <p>Aligns you with higher cosmic frequencies.</p>
+      </div>
+    </div>
+    <!-- Large Generator -->
+    <div class="product-card">
+      <img src="images/large.png" alt="Large Generator">
+      <div class="product-info">
+        <h3>Large Generator</h3>
+        <p>Size: 7"+</p>
+        <p>Price: $275</p>
+        <p>Premium generator with layered Source energy.</p>
+      </div>
+    </div>
+    <!-- Seasonal/Themed Editions -->
+    <div class="product-card">
+      <img src="images/seasonal.png" alt="Seasonal / Themed Editions">
+      <div class="product-info">
+        <h3>Seasonal / Themed Editions</h3>
+        <p>Size: 5-6"</p>
+        <p>Price: $200</p>
+        <p>Holiday or color-themed creations: Christmas, 420, Valentine’s, mushrooms, etc.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <h2>Join the Energetic Movement</h2>
+  <p>Follow us on Instagram or email us to request custom creations.</p>
+  <a href="#">Email</a>
+  <a href="#">Instagram</a>
+</section>
+
+<footer>
+  <p>&copy; 2025 New Earth Orgone</p>
+</footer>
+</body>
+</html>
